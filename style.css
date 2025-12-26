@@ -1,0 +1,243 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+body{
+  background : url(img/teamodidi.webp);
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  
+}
+
+.libro{
+  width: 210mm;
+  height: 297mm;
+  position: relative;
+}
+
+.pagina{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+  display: none;
+}
+
+.pagina.activa{
+  display: block;
+}
+
+.encabezado{
+  background: url(gif/gif2.gif);
+  background-position: center;
+  padding: 0%;
+  height: 130px;
+  margin-top: 0%;
+  margin-right: 0%;
+  margin-bottom: 0%;
+  margin-left: 0%;
+  display: flex;
+  place-items: center;
+}
+
+
+
+.nav{
+  position: absolute;
+  bottom: 20px;
+  background: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.nav.izquierda{ left: 20px; }
+.nav.derecha{ right: 20px; }
+
+.gif-flotante{
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  width: 80px;
+  cursor: pointer;
+}
+
+
+
+#beso{
+  width: 200px;
+  margin: 50px;
+  cursor: pointer;
+}
+
+
+.textocabeza{
+  font-size: 40px;
+  font-family: "Sirivennela", sans-serif;
+  color: #ffffff;
+  font-style: color white;
+  background: rgba(255, 255, 255, 0);
+  margin: 15px;
+  margin-left: 20;
+  padding: 10px;
+  justify-content: center;
+}
+
+
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(96, 178, 255, 0);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-contenido {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.textow {
+  margin: 85px;
+}
+
+.textow2 {
+
+  margin-bottom: 0px;
+  margin-left: 30px;
+  margin-right: 30px;
+  margin-top: 30px;
+}
+.roma {
+  margin: 15px;
+  font-family: sans-serif;
+  font-size: 18px;
+
+}
+
+.encabezado2{
+  background: url(gif/didi.gif);
+  background-position: center;
+  padding: 0%;
+  height: 130px;
+  margin-top: 0%;
+  margin-right: 0%;
+  margin-bottom: 0%;
+  margin-left: 0%;
+  display: flex;
+  place-items: center;
+}
+
+.btnMusica {
+  width: 90px;
+  margin: 40px;
+}
+
+.textow21{
+  display: flex;
+  margin-bottom: 30px;
+  margin-left: 30px;
+  margin-right: 30px;
+  margin-top: 0px;
+}
+.gif-boton1{
+  width: 130px;
+  place-items: center;
+}
+
+.gif-boton2{
+  width: 220px;
+  padding-right: 45px;
+  margin-right: 15px;
+  place-items: left;
+}
+.roma1{
+  margin-bottom: 15px;
+  margin-left: 15px;
+  margin-right: 0px;
+  margin-top: 0px;
+  font-family: sans-serif;
+  font-size: 18px;
+}
+
+
+
+.cell {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: monospace;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.wuawua{
+  position: relative;
+  background: url(gif/myoso.gif);
+  background-position: center;
+  padding: 0%;
+  height: 100px;
+  margin-top: 0%;
+  margin-right: 0%;
+  margin-bottom: 0%;
+  margin-left: 0%;
+  display: flex;
+  place-items: center;
+  bottom: 35px;
+}
+
+.encabezado3{
+  background: url(gif/ñiñiñi.gif);
+  background-position: center;
+  padding: 0%;
+  height: 130px;
+  margin-top: 0%;
+  margin-right: 0%;
+  margin-bottom: 0%;
+  margin-left: 0%;
+  display: flex;
+  place-items: center;
+  }
+
+  .encabezado6{
+  background: url(gif/fondoteamo.gif);
+  background-position: center;
+  padding: 0%;
+  height: 130px;
+  margin-top: 0%;
+  margin-right: 0%;
+  margin-bottom: 0%;
+  margin-left: 0%;
+  display: flex;
+  place-items: center;
+  }
+
+  .gif-boton3{
+    top: 65px;
+    left: 350px;
+    width: 110px;
+  }
+
+  .gif-boton4{
+    top: 65px;
+    left: 500px;
+    width: 130px;
+    
+  }
+
+
+
+  
